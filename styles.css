@@ -33,13 +33,14 @@ a:focus-visible { outline: 2px solid var(--gold); outline-offset: 5px; }
 .nav .lang { color: var(--text); border: 1px solid var(--line); border-radius: 99px; padding: .25rem .8rem; }
 .hero {
   padding-block: clamp(2.75rem, 6vw, 5rem) clamp(2.25rem, 4vw, 3.5rem);
-  background: radial-gradient(ellipse 32rem 23rem at 77% 48%, #3a252d 0%, transparent 77%);
+  background: radial-gradient(ellipse 32rem 23rem at 62% 48%, #3a252d 0%, transparent 77%);
 }
 .hero-inner {
   display: grid;
-  grid-template-columns: minmax(0, 1.55fr) minmax(12rem, 1fr);
+  grid-template-columns: minmax(0, min(56%, 34rem)) minmax(0, 24rem);
   align-items: center;
-  gap: clamp(2rem, 5vw, 4.75rem);
+  justify-content: start;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
 }
 .hero-intro { color: var(--gold); font-weight: 630; }
 .hero-copy h1 { max-width: 19ch; margin-top: .75rem; font: 400 clamp(2.65rem, 4.8vw, 4.6rem)/1.04 var(--serif); letter-spacing: -.05em; text-wrap: balance; }
